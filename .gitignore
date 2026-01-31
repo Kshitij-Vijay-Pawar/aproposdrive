@@ -1,0 +1,55 @@
+# =========================
+# Node.js / npm
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.local
+.env.*.local
+
+# =========================
+# Build outputs
+# =========================
+dist/
+build/
+out/
+
+# =========================
+# Vite / React
+# =========================
+client/dist/
+client/node_modules/
+server/node_modules/
+
+# =========================
+# Docker
+# =========================
+*.log
+docker-data/
+mongo-data/
+.env.docker
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Editor / IDE
+# =========================
+.vscode/
+.idea/
+*.swp
+
+# =========================
+# Git
+# =========================
+.git/
